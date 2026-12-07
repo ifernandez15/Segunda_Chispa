@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Segunda Chispa | Catálogo</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/catalogo.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="catalogo.html">Segunda <span>Chispa</span></a>
+    <nav class="nav-actions"><a class="nav-link active" href="catalogo.html">Catálogo</a><a class="nav-link" href="carrito.html">Carrito <span class="cart-count" id="cartCount">0</span></a><button class="btn btn-outline btn-small" data-logout>Cerrar sesión</button></nav>
+  </header>
+  <main class="page-wrap">
+    <section class="hero">
+      <div><p class="eyebrow">ENCUENTRA TU PRÓXIMO FAVORITO</p><h1>Electrodomésticos para una nueva historia.</h1><p>Explora opciones para darle una segunda chispa a tu hogar.</p></div>
+      <div class="hero-mark" aria-hidden="true">SC</div>
+    </section>
+    <section class="section-heading"><div><p class="eyebrow">NUESTRO INVENTARIO</p><h2>Catálogo de productos</h2><p class="muted">Busca, filtra y consulta los detalles de cada artículo.</p></div><span class="result-count" id="resultCount"></span></section>
+    <section class="filters panel">
+      <div class="filter-search"><label for="busqueda">Buscar producto</label><input id="busqueda" type="search" placeholder="Ej. refrigerador, lavadora..."></div>
+      <div><label for="categoria">Categoría</label><select id="categoria"><option value="">Todas las categorías</option></select></div>
+      <div><label for="orden">Ordenar por</label><select id="orden"><option value="default">Recomendados</option><option value="price-asc">Precio: menor a mayor</option><option value="price-desc">Precio: mayor a menor</option><option value="name">Nombre A-Z</option></select></div>
+    </section>
+    <div id="estadoCatalogo" class="state-message" role="status">Cargando productos...</div>
+    <section id="productosGrid" class="products-grid" aria-live="polite"></section>
+  </main>
+  <footer class="site-footer">Segunda Chispa · Un nuevo hogar para tus electrodomésticos.</footer>
+</body>
+</html>

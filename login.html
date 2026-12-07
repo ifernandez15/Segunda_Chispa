@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Inicia sesión en Segunda Chispa.">
+  <title>Segunda Chispa | Iniciar sesión</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/auth.js" defer></script>
+</head>
+<body class="auth-body">
+  <main class="auth-layout">
+    <section class="auth-card">
+      <a class="brand" href="login.html">Segunda <span>Chispa</span></a>
+      <p class="eyebrow">DALE UNA SEGUNDA VIDA A TUS ELECTRODOMÉSTICOS</p>
+      <h1>Bienvenido</h1>
+      <p class="muted">Ingresa a tu cuenta para continuar.</p>
+      <form id="formLogin">
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" placeholder="correo@ejemplo.com" autocomplete="email" required>
+        <label for="contrasena">Contraseña</label>
+        <input type="password" id="contrasena" placeholder="Tu contraseña" autocomplete="current-password" required>
+        <button type="submit" class="btn btn-primary">Iniciar sesión</button>
+      </form>
+      <p class="auth-switch">¿Todavía no tienes una cuenta? <a href="registro.html">Regístrate</a></p>
+      <p class="demo-note">Proyecto académico: las cuentas se guardan localmente en este navegador.</p>
+    </section>
+  </main>
+</body>
+</html>
